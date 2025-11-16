@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#DC2626',
+                        secondary: '#000000',
+                        accent: '#EF4444',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <script>window.FontAwesomeConfig = {autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>::-webkit-scrollbar{display:none;}</style>
+</head>
+<body class="font-sans bg-white text-gray-900">
+
+<div id="top-bar" class="bg-secondary text-white py-3">
+    <div class="container mx-auto px-4">
+        <div class="flex flex-wrap items-center justify-between">
+            <div class="flex items-center space-x-6">
+                <div class="flex items-center space-x-2">
+                    <i class="fa-solid fa-gift text-primary"></i>
+                    <span class="text-sm font-medium">Free Football Taster Class Now - Limited Spots!</span>
+                </div>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="#book" class="bg-primary hover:bg-red-700 text-white px-6 py-2 rounded-full font-semibold text-sm transition-all duration-300 transform hover:scale-105">
+                    Book Now
+                </a>
+                <a href="tel:+447123456789" class="bg-white text-secondary hover:bg-gray-100 px-6 py-2 rounded-full font-semibold text-sm transition-all duration-300 flex items-center space-x-2">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>24/7 Support</span>
+                </a>
+                <a href="tel:+447123456789" class="border-2 border-white text-white hover:bg-white hover:text-secondary px-6 py-2 rounded-full font-semibold text-sm transition-all duration-300">
+                    Call Now
+                </a>
+                <a href="#login" class="text-white hover:text-primary transition-all duration-300 flex items-center space-x-2">
+                    <i class="fa-regular fa-user"></i>
+                    <span class="text-sm font-medium">Login / Sign Up</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<header id="header" class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between py-4">
+            <div class="flex items-center space-x-12">
+                <a href="#home" class="flex items-center">
+                    <div class="w-32 h-16 flex items-center justify-center">
+                        <img class="h-full w-auto object-contain" src="https://leanlivingjourney.com/wp-content/uploads/2025/11/Untitled-design.png" alt="Kick Off England Football Coaching logo with red, white and black colors, modern minimalist design, football academy branding" />
+                        <h2>COACHING</h2>
+                    </div>
+                </a>
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="#home" class="text-secondary hover:text-primary font-semibold text-sm transition-all duration-300 border-b-2 border-primary pb-1">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary font-semibold text-sm transition-all duration-300">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary font-semibold text-sm transition-all duration-300">Services</a>
+                    <a href="#success" class="text-gray-700 hover:text-primary font-semibold text-sm transition-all duration-300">Success</a>
+                    <a href="#shop" class="text-gray-700 hover:text-primary font-semibold text-sm transition-all duration-300">Shop</a>
+                    <a href="#blog" class="text-gray-700 hover:text-primary font-semibold text-sm transition-all duration-300">Blog</a>
+                    <a href="#calendar" class="text-gray-700 hover:text-primary font-semibold text-sm transition-all duration-300">Calendar</a>
+                    <a href="#venue" class="text-gray-700 hover:text-primary font-semibold text-sm transition-all duration-300">Venue</a>
+                    <a href="#terms" class="text-gray-700 hover:text-primary font-semibold text-sm transition-all duration-300">Terms</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary font-semibold text-sm transition-all duration-300">Contact</a>
+                </nav>
+            </div>
+            <div class="flex items-center space-x-6">
+                <div class="relative">
+                    <input type="text" placeholder="Search..." class="pl-10 pr-4 py-2 border-2 border-gray-200 rounded-full focus:outline-none focus:border-primary transition-all duration-300 w-64">
+                    <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+                <a href="#cart" class="relative">
+                    <i class="fa-solid fa-shopping-cart text-2xl text-secondary hover:text-primary transition-all duration-300"></i>
+                    <span class="absolute -top-2 -right-2 bg-primary text-white text-xs w-5 h-5 rounded-full flex items-center justify-center font-bold">3</span>
+                </a>
+                <button class="lg:hidden text-secondary text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section id="hero" class="relative h-[800px] overflow-hidden">
+    <div class="absolute inset-0">
+        <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/f6fceb4a51-6e2e0904147f18f1ee2b.png" alt="Young blonde and brown-haired children playing football on green pitch, dynamic action shot, professional coaching session, modern football academy atmosphere" />
+        <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent"></div>
+    </div>
+    <div class="relative container mx-auto px-4 h-full flex items-center">
+        <div class="max-w-3xl">
+            <div class="inline-block bg-primary text-white px-6 py-2 rounded-full mb-6 font-semibold text-sm">
+                <i class="fa-solid fa-trophy mr-2"></i>
+                Premier Youth Football Academy in England
+            </div>
+            <h1 class="text-white font-display text-7xl font-black mb-6 leading-tight">
+                Kick Off Your<br/>
+                <span class="text-primary">Football Journey</span><br/>
+                Today
+            </h1>
+            <p class="text-white text-xl mb-8 leading-relaxed max-w-2xl">
+                Professional football coaching for ages 2-23. Develop skills, build confidence, and unlock your potential with our expert coaches and proven training methodology.
+            </p>
+            <div class="flex items-center space-x-4 mb-8">
+                <a href="#book" class="bg-primary hover:bg-red-700 text-white px-10 py-4 rounded-full font-bold text-lg transition-all duration-300 transform hover:scale-105 shadow-2xl flex items-center space-x-3">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Book Free Taster</span>
+                </a>
+                <a href="#services" class="bg-white hover:bg-gray-100 text-secondary px-10 py-4 rounded-full font-bold text-lg transition-all duration-300 transform hover:scale-105 shadow-2xl flex items-center space-x-3">
+                    <i class="fa-solid fa-futbol"></i>
+                    <span>View Services</span>
+                </a>
+            </div>
+            <div class="flex items-center space-x-6">
+                <span class="text-white font-semibold">Follow Us:</span>
+                <a href="#" class="w-12 h-12 bg-white/20 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                    <i class="fa-brands fa-facebook-f text-white text-lg"></i>
+                </a>
+                <a href="#" class="w-12 h-12 bg-white/20 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                    <i class="fa-brands fa-instagram text-white text-lg"></i>
+                </a>
+                <a href="#" class="w-12 h-12 bg-white/20 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                    <i class="fa-brands fa-twitter text-white text-lg"></i>
+                </a>
+                <a href="#" class="w-12 h-12 bg-white/20 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                    <i class="fa-brands fa-youtube text-white text-lg"></i>
+                </a>
+                <a href="#" class="w-12 h-12 bg-white/20 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                    <i class="fa-brands fa-tiktok text-white text-lg"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <i class="fa-solid fa-chevron-down text-white text-3xl"></i>
+    </div>
+</section>
+
+<section id="about" class="py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
+            <div class="relative">
+                <div class="absolute -top-6 -left-6 w-full h-full border-4 border-primary rounded-2xl"></div>
+                <div class="relative h-[600px] overflow-hidden rounded-2xl shadow-2xl">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/5d88ce0fea-e7e82041af8ad2e950c6.png" alt="Young blonde children receiving professional football coaching, happy kids learning football skills, modern training facility with red and black branding" />
+                </div>
+                <div class="absolute -bottom-8 -right-8 bg-primary text-white p-8 rounded-2xl shadow-2xl">
+                    <div class="text-5xl font-black mb-2">10+</div>
+                    <div class="text-sm font-semibold">Years Experience</div>
+                </div>
+            </div>
+            <div>
+                <div class="inline-block bg-primary/10 text-primary px-6 py-2 rounded-full mb-6 font-semibold text-sm">
+                    <i class="fa-solid fa-star mr-2"></i>
+                    About Kick Off England
+                </div>
+                <h2 class="text-5xl font-display font-black text-secondary mb-6 leading-tight">
+                    Building Future<br/>
+                    <span class="text-primary">Football Stars</span>
+                </h2>
+                <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                    Kick Off England Football Coaching is a premier youth football academy dedicated to developing young talent from ages 2 to 23. Our comprehensive training programs combine technical excellence with character development, creating not just better players, but better people.
+                </p>
+                <p class="text-gray-700 text-lg mb-8 leading-relaxed">
+                    With state-of-the-art facilities, UEFA-qualified coaches, and a proven track record of success, we provide a clear pathway for players to reach their full potential, whether that's playing professionally or simply enjoying the beautiful game.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-users text-primary text-2xl"></i>
+                        </div>
+                        <div class="text-3xl font-black text-secondary mb-2">500+</div>
+                        <div class="text-gray-600 font-semibold">Active Players</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-certificate text-primary text-2xl"></i>
+                        </div>
+                        <div class="text-3xl font-black text-secondary mb-2">15+</div>
+                        <div class="text-gray-600 font-semibold">Qualified Coaches</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-trophy text-primary text-2xl"></i>
+                        </div>
+                        <div class="text-3xl font-black text-secondary mb-2">50+</div>
+                        <div class="text-gray-600 font-semibold">Championships Won</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div id="about-kickoff" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1a5afd0892-6bba253eb072c6189e54.png" alt="Young football players celebrating goal, team spirit, youth football academy training session with coaches" />
+                </div>
+                <div class="p-8">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-futbol text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-4">About Kick Off</h3>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        Founded with a passion for developing young talent, Kick Off England provides a structured pathway from toddler sessions to elite youth development. Our holistic approach focuses on technical skills, tactical awareness, physical conditioning, and mental resilience.
+                    </p>
+                    <a href="#book" class="inline-flex items-center space-x-2 bg-primary hover:bg-red-700 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300">
+                        <span>Book Free Taster</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div id="philosophy" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/014b140625-d1c5c88f832268837a46.png" alt="Football coach teaching young blonde boy football techniques, one-on-one coaching session, professional youth development" />
+                </div>
+                <div class="p-8">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-lightbulb text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-4">Our Philosophy</h3>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        We believe every child deserves the opportunity to excel. Our philosophy centers on creating a positive, inclusive environment where players can develop at their own pace while being challenged to reach new heights. We emphasize respect, discipline, teamwork, and sportsmanship alongside technical excellence.
+                    </p>
+                    <a href="#about" class="inline-flex items-center space-x-2 bg-secondary hover:bg-gray-800 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300">
+                        <span>Learn More</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div id="why-choose" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1312ab6775-28764f349a2db4a6b373.png" alt="Group of diverse young football players training together, modern football academy facilities, professional coaching environment" />
+                </div>
+                <div class="p-8">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-medal text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-4">Why Choose Kick Off?</h3>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        UEFA-qualified coaches, proven training methodology, state-of-the-art facilities, small group sizes for personalized attention, clear player development pathway, competitive match opportunities, and a track record of producing academy players and professional footballers.
+                    </p>
+                    <a href="#services" class="inline-flex items-center space-x-2 bg-secondary hover:bg-gray-800 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300">
+                        <span>Explore Programs</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="py-24 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <div class="inline-block bg-primary/10 text-primary px-6 py-2 rounded-full mb-6 font-semibold text-sm">
+                <i class="fa-solid fa-graduation-cap mr-2"></i>
+                Our Training Programs
+            </div>
+            <h2 class="text-5xl font-display font-black text-secondary mb-6">
+                Choose Your <span class="text-primary">Development Path</span>
+            </h2>
+            <p class="text-gray-700 text-xl max-w-3xl mx-auto leading-relaxed">
+                From toddlers taking their first steps in football to elite youth players preparing for professional careers, we have the perfect program for every age and ability level.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+            <div class="relative h-[500px] overflow-hidden rounded-2xl shadow-2xl">
+                <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/100e687e7b-b6c142fa4828b09be382.png" alt="Professional football coaching session with young players, modern training ground, coaches working with youth athletes" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end">
+                    <div class="p-8 text-white">
+                        <h3 class="text-3xl font-display font-bold mb-3">Expert Coaching Excellence</h3>
+                        <p class="text-lg leading-relaxed">All our coaches hold UEFA qualifications and undergo regular professional development to deliver world-class training.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative h-[500px] overflow-hidden rounded-2xl shadow-2xl">
+                <img class="w-full h-full object-cover" src="https://www.sportsfacilitiesgroup.co.uk/wp-content/uploads/2017/06/3G-rugby-pitch.jpg" alt="Professional football coaching session with young players, modern training ground, coaches working with youth athletes" />
+                <!-- <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                    <source src="football-training-video.mp4" type="video/mp4">
+                </video> -->
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end">
+                    <div class="p-8 text-white">
+                        <h3 class="text-3xl font-display font-bold mb-3">State-of-the-Art Facilities</h3>
+                        <p class="text-lg leading-relaxed">Train on premium 3G pitches with professional equipment and modern changing facilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div id="service-little-kicks" class="bg-gradient-to-br from-gray-50 to-white rounded-2xl shadow-xl p-8 border-2 border-gray-100 hover:border-primary transition-all duration-300 transform hover:scale-105">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">
+                        <i class="fa-solid fa-baby text-primary text-3xl"></i>
+                    </div>
+                    <div class="bg-primary text-white px-4 py-1 rounded-full text-sm font-bold">Ages 2-5</div>
+                </div>
+                <h3 class="text-2xl font-display font-bold text-secondary mb-3">Little Kicks</h3>
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    Fun-focused introduction to football for toddlers and pre-schoolers. Develop basic motor skills, coordination, and social interaction through age-appropriate games and activities. Parent participation encouraged!
+                </p>
+                <div class="bg-gray-50 rounded-xl p-4 mb-6">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Duration:</span>
+                        <span class="text-secondary font-bold">45 mins</span>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Frequency:</span>
+                        <span class="text-secondary font-bold">Weekly</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-gray-600 font-semibold">Group Size:</span>
+                        <span class="text-secondary font-bold">Max 10</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <div class="text-3xl font-black text-primary">£45</div>
+                        <div class="text-gray-600 text-sm">per month</div>
+                    </div>
+                </div>
+                <a href="#book" class="block w-full bg-primary hover:bg-red-700 text-white text-center px-6 py-4 rounded-full font-bold transition-all duration-300 transform hover:scale-105">
+                    <i class="fa-solid fa-calendar-check mr-2"></i>
+                    Book Now
+                </a>
+            </div>
+
+            <div id="service-youth-academy" class="bg-gradient-to-br from-gray-50 to-white rounded-2xl shadow-xl p-8 border-2 border-primary transition-all duration-300 transform hover:scale-105 relative">
+                <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-primary text-white px-6 py-2 rounded-full text-sm font-bold shadow-lg">
+                    MOST POPULAR
+                </div>
+                <div class="flex items-center justify-between mb-6">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">
+                        <i class="fa-solid fa-child text-primary text-3xl"></i>
+                    </div>
+                    <div class="bg-primary text-white px-4 py-1 rounded-full text-sm font-bold">Ages 6-12</div>
+                </div>
+                <h3 class="text-2xl font-display font-bold text-secondary mb-3">Youth Academy</h3>
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    Comprehensive technical and tactical development for primary school age players. Focus on ball mastery, passing, dribbling, shooting, and game understanding. Competitive match opportunities available.
+                </p>
+                <div class="bg-gray-50 rounded-xl p-4 mb-6">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Duration:</span>
+                        <span class="text-secondary font-bold">90 mins</span>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Frequency:</span>
+                        <span class="text-secondary font-bold">2x Weekly</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-gray-600 font-semibold">Group Size:</span>
+                        <span class="text-secondary font-bold">Max 16</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <div class="text-3xl font-black text-primary">£85</div>
+                        <div class="text-gray-600 text-sm">per month</div>
+                    </div>
+                </div>
+                <a href="#book" class="block w-full bg-primary hover:bg-red-700 text-white text-center px-6 py-4 rounded-full font-bold transition-all duration-300 transform hover:scale-105">
+                    <i class="fa-solid fa-calendar-check mr-2"></i>
+                    Book Now
+                </a>
+            </div>
+
+            <div id="service-elite" class="bg-gradient-to-br from-gray-50 to-white rounded-2xl shadow-xl p-8 border-2 border-gray-100 hover:border-primary transition-all duration-300 transform hover:scale-105">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">
+                        <i class="fa-solid fa-user-graduate text-primary text-3xl"></i>
+                    </div>
+                    <div class="bg-primary text-white px-4 py-1 rounded-full text-sm font-bold">Ages 13-17</div>
+                </div>
+                <h3 class="text-2xl font-display font-bold text-secondary mb-3">Elite Program</h3>
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    Advanced training for serious young players with academy aspirations. High-intensity sessions covering advanced tactics, position-specific training, strength & conditioning, and mental preparation. Trial required.
+                </p>
+                <div class="bg-gray-50 rounded-xl p-4 mb-6">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Duration:</span>
+                        <span class="text-secondary font-bold">2 hours</span>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Frequency:</span>
+                        <span class="text-secondary font-bold">3x Weekly</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-gray-600 font-semibold">Group Size:</span>
+                        <span class="text-secondary font-bold">Max 20</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <div class="text-3xl font-black text-primary">£125</div>
+                        <div class="text-gray-600 text-sm">per month</div>
+                    </div>
+                </div>
+                <a href="#book" class="block w-full bg-primary hover:bg-red-700 text-white text-center px-6 py-4 rounded-full font-bold transition-all duration-300 transform hover:scale-105">
+                    <i class="fa-solid fa-calendar-check mr-2"></i>
+                    Book Now
+                </a>
+            </div>
+
+            <div id="service-pros" class="bg-gradient-to-br from-gray-50 to-white rounded-2xl shadow-xl p-8 border-2 border-gray-100 hover:border-primary transition-all duration-300 transform hover:scale-105">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">
+                        <i class="fa-solid fa-star text-primary text-3xl"></i>
+                    </div>
+                    <div class="bg-primary text-white px-4 py-1 rounded-full text-sm font-bold">Ages 18-23</div>
+                </div>
+                <h3 class="text-2xl font-display font-bold text-secondary mb-3">Pro Development</h3>
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    Elite pathway for young adults pursuing professional or semi-professional football. Includes video analysis, sports science support, nutrition guidance, and connections to clubs and scouts. Assessment required.
+                </p>
+                <div class="bg-gray-50 rounded-xl p-4 mb-6">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Duration:</span>
+                        <span class="text-secondary font-bold">2.5 hours</span>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Frequency:</span>
+                        <span class="text-secondary font-bold">4x Weekly</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-gray-600 font-semibold">Group Size:</span>
+                        <span class="text-secondary font-bold">Max 18</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <div class="text-3xl font-black text-primary">£175</div>
+                        <div class="text-gray-600 text-sm">per month</div>
+                    </div>
+                </div>
+                <a href="#book" class="block w-full bg-primary hover:bg-red-700 text-white text-center px-6 py-4 rounded-full font-bold transition-all duration-300 transform hover:scale-105">
+                    <i class="fa-solid fa-calendar-check mr-2"></i>
+                    Book Now
+                </a>
+            </div>
+
+            <div id="service-events" class="bg-gradient-to-br from-gray-50 to-white rounded-2xl shadow-xl p-8 border-2 border-gray-100 hover:border-primary transition-all duration-300 transform hover:scale-105">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">
+                        <i class="fa-solid fa-calendar-days text-primary text-3xl"></i>
+                    </div>
+                    <div class="bg-primary text-white px-4 py-1 rounded-full text-sm font-bold">All Ages</div>
+                </div>
+                <h3 class="text-2xl font-display font-bold text-secondary mb-3">Special Events</h3>
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    Holiday camps, tournaments, showcase events, and special clinics. Perfect for players wanting extra training during school breaks or to experience competitive football in a fun, supportive environment.
+                </p>
+                <div class="bg-gray-50 rounded-xl p-4 mb-6">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Duration:</span>
+                        <span class="text-secondary font-bold">Varies</span>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Frequency:</span>
+                        <span class="text-secondary font-bold">Seasonal</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-gray-600 font-semibold">Group Size:</span>
+                        <span class="text-secondary font-bold">Varies</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <div class="text-3xl font-black text-primary">£35</div>
+                        <div class="text-gray-600 text-sm">per day</div>
+                    </div>
+                </div>
+                <a href="#book" class="block w-full bg-primary hover:bg-red-700 text-white text-center px-6 py-4 rounded-full font-bold transition-all duration-300 transform hover:scale-105">
+                    <i class="fa-solid fa-calendar-check mr-2"></i>
+                    Book Now
+                </a>
+            </div>
+
+            <div id="service-parties" class="bg-gradient-to-br from-gray-50 to-white rounded-2xl shadow-xl p-8 border-2 border-gray-100 hover:border-primary transition-all duration-300 transform hover:scale-105">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">
+                        <i class="fa-solid fa-cake-candles text-primary text-3xl"></i>
+                    </div>
+                    <div class="bg-primary text-white px-4 py-1 rounded-full text-sm font-bold">Ages 4-16</div>
+                </div>
+                <h3 class="text-2xl font-display font-bold text-secondary mb-3">Birthday Parties</h3>
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    Make your child's birthday unforgettable with a football-themed party! Includes structured games, mini-tournament, medals for all participants, and dedicated party host. Party room and refreshments available.
+                </p>
+                <div class="bg-gray-50 rounded-xl p-4 mb-6">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Duration:</span>
+                        <span class="text-secondary font-bold">2 hours</span>
+                    </div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-600 font-semibold">Includes:</span>
+                        <span class="text-secondary font-bold">Host & Medals</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-gray-600 font-semibold">Group Size:</span>
+                        <span class="text-secondary font-bold">Up to 20</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <div class="text-3xl font-black text-primary">£200</div>
+                        <div class="text-gray-600 text-sm">per party</div>
+                    </div>
+                </div>
+                <a href="#book" class="block w-full bg-primary hover:bg-red-700 text-white text-center px-6 py-4 rounded-full font-bold transition-all duration-300 transform hover:scale-105">
+                    <i class="fa-solid fa-calendar-check mr-2"></i>
+                    Book Now
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="video-gallery" class="py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <div class="inline-block bg-primary/10 text-primary px-6 py-2 rounded-full mb-6 font-semibold text-sm">
+                <i class="fa-solid fa-video mr-2"></i>
+                Training in Action
+            </div>
+            <h2 class="text-5xl font-display font-black text-secondary mb-6">
+                See Our <span class="text-primary">Programs</span> Live
+            </h2>
+            <p class="text-gray-700 text-xl max-w-3xl mx-auto leading-relaxed">
+                Watch highlights from our training sessions and see how we develop players at every age level.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div id="video-little-kicks" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 bg-gray-200">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/4259f9201c-2cc0d102ffc89a5cb5ca.png" alt="Toddlers playing football with coaches, Little Kicks program, fun football activities for young children ages 2-5" />
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <button class="w-20 h-20 bg-primary rounded-full flex items-center justify-center hover:bg-red-700 transition-all duration-300 transform hover:scale-110">
+                            <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Little Kicks Highlights</h3>
+                    <p class="text-gray-600 text-sm mb-3">Watch our youngest players develop fundamental skills through fun activities</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span><i class="fa-solid fa-clock mr-1"></i> 3:24</span>
+                        <span><i class="fa-solid fa-eye mr-1"></i> 2.5K views</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="video-youth" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 bg-gray-200">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/554bf6c098-cc2ff54b6cf748687319.png" alt="Youth football academy training session, children ages 6-12 practicing football drills with professional coaches" />
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <button class="w-20 h-20 bg-primary rounded-full flex items-center justify-center hover:bg-red-700 transition-all duration-300 transform hover:scale-110">
+                            <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Youth Academy Training</h3>
+                    <p class="text-gray-600 text-sm mb-3">Technical drills and tactical development for our youth players</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span><i class="fa-solid fa-clock mr-1"></i> 5:18</span>
+                        <span><i class="fa-solid fa-eye mr-1"></i> 4.2K views</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="video-elite" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 bg-gray-200">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/13db3f35a2-cfb252dc7096076cde98.png" alt="Elite teenage football players in intensive training session, ages 13-17, advanced football coaching drills" />
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <button class="w-20 h-20 bg-primary rounded-full flex items-center justify-center hover:bg-red-700 transition-all duration-300 transform hover:scale-110">
+                            <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Elite Program Sessions</h3>
+                    <p class="text-gray-600 text-sm mb-3">High-intensity training with our elite teenage players</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span><i class="fa-solid fa-clock mr-1"></i> 6:42</span>
+                        <span><i class="fa-solid fa-eye mr-1"></i> 3.8K views</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="video-pros" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 bg-gray-200">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/a49d13ec23-35fb3b9e21909f26adce.png" alt="Young adult football players ages 18-23 in professional development training, advanced tactical sessions" />
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <button class="w-20 h-20 bg-primary rounded-full flex items-center justify-center hover:bg-red-700 transition-all duration-300 transform hover:scale-110">
+                            <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Pro Development Path</h3>
+                    <p class="text-gray-600 text-sm mb-3">Watch our senior players prepare for professional football</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span><i class="fa-solid fa-clock mr-1"></i> 7:15</span>
+                        <span><i class="fa-solid fa-eye mr-1"></i> 5.1K views</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="video-events" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 bg-gray-200">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/aa43468ad7-4d108242d10bce7930a3.png" alt="Football tournament event with young players competing, special football camp activities, holiday football program" />
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <button class="w-20 h-20 bg-primary rounded-full flex items-center justify-center hover:bg-red-700 transition-all duration-300 transform hover:scale-110">
+                            <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Special Events & Camps</h3>
+                    <p class="text-gray-600 text-sm mb-3">Highlights from our tournaments and holiday camps</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span><i class="fa-solid fa-clock mr-1"></i> 4:56</span>
+                        <span><i class="fa-solid fa-eye mr-1"></i> 3.3K views</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="video-parties" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 bg-gray-200">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/e216f92f0d-4a55e8e153a0ea02040e.png" alt="Children enjoying football birthday party, kids celebrating with football games and activities" />
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <button class="w-20 h-20 bg-primary rounded-full flex items-center justify-center hover:bg-red-700 transition-all duration-300 transform hover:scale-110">
+                            <i class="fa-solid fa-play text-white text-2xl ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Birthday Party Fun</h3>
+                    <p class="text-gray-600 text-sm mb-3">See how we make football birthdays unforgettable</p>
+                    <div class="flex items-center justify-between text-sm text-gray-500">
+                        <span><i class="fa-solid fa-clock mr-1"></i> 3:38</span>
+                        <span><i class="fa-solid fa-eye mr-1"></i> 2.9K views</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="story" class="py-24 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="inline-block bg-primary/10 text-primary px-6 py-2 rounded-full mb-6 font-semibold text-sm">
+                    <i class="fa-solid fa-book mr-2"></i>
+                    Our Journey
+                </div>
+                <h2 class="text-5xl font-display font-black text-secondary mb-6 leading-tight">
+                    The <span class="text-primary">Kick Off</span><br/>
+                    Story
+                </h2>
+                <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                    Kick Off England Football Coaching was founded in 2014 by former professional footballer James Henderson, who recognized the need for high-quality, accessible youth football development in England. What started as weekend sessions for 20 local children has grown into one of the region's most respected football academies.
+                </p>
+                <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                    Our philosophy has always been simple: every child deserves the opportunity to develop their football skills in a positive, supportive environment with qualified coaches who genuinely care about their progress. We believe football teaches life skills—discipline, teamwork, resilience, and respect—that extend far beyond the pitch.
+                </p>
+                <p class="text-gray-700 text-lg mb-8 leading-relaxed">
+                    Today, we're proud to have helped over 2,000 young players develop their skills, with many progressing to academy football and several reaching professional levels. But our greatest achievement is seeing the confidence, friendships, and love for the game that we help nurture in every child who joins us.
+                </p>
+                <div class="grid grid-cols-2 gap-6 mb-8">
+                    <div class="bg-gray-50 p-6 rounded-xl">
+                        <div class="text-4xl font-black text-primary mb-2">2014</div>
+                        <div class="text-gray-700 font-semibold">Year Founded</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl">
+                        <div class="text-4xl font-black text-primary mb-2">2000+</div>
+                        <div class="text-gray-700 font-semibold">Players Trained</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl">
+                        <div class="text-4xl font-black text-primary mb-2">50+</div>
+                        <div class="text-gray-700 font-semibold">Trophies Won</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl">
+                        <div class="text-4xl font-black text-primary mb-2">98%</div>
+                        <div class="text-gray-700 font-semibold">Satisfaction Rate</div>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#about" class="bg-primary hover:bg-red-700 text-white px-8 py-4 rounded-full font-bold transition-all duration-300 transform hover:scale-105 inline-flex items-center space-x-2">
+                        <span>Learn More</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="bg-secondary hover:bg-gray-800 text-white px-8 py-4 rounded-full font-bold transition-all duration-300 transform hover:scale-105 inline-flex items-center space-x-2">
+                        <span>Get In Touch</span>
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="space-y-6">
+                        <div class="h-64 overflow-hidden rounded-2xl shadow-xl">
+                            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/00e8db3f10-d274bf03a7fe8eccee78.png" alt="Young blonde boy dribbling football with coach watching, youth football development, professional coaching" />
+                        </div>
+                        <div class="h-80 overflow-hidden rounded-2xl shadow-xl">
+                            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/4d26590d67-3e9516714a1a75fdb580.png" alt="Group of young football players celebrating team goal, youth teamwork and sportsmanship" />
+                        </div>
+                    </div>
+                    <div class="space-y-6 pt-12">
+                        <div class="h-80 overflow-hidden rounded-2xl shadow-xl">
+                            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/c346668a03-e735c7c9346e3a77212e.png" alt="Football coach demonstrating technique to young players, professional youth football training session" />
+                        </div>
+                        <div class="h-64 overflow-hidden rounded-2xl shadow-xl">
+                            <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/887f3a509e-9045a15a18794907fe95.png" alt="Young football players receiving medals and trophy, youth football tournament winners celebration" />
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute -bottom-8 -left-8 bg-primary text-white p-8 rounded-2xl shadow-2xl max-w-xs">
+                    <div class="flex items-center space-x-4 mb-3">
+                        <i class="fa-solid fa-quote-left text-3xl opacity-50"></i>
+                    </div>
+                    <p class="text-sm leading-relaxed mb-3">
+                        "Best decision we made! My son's confidence has soared and he's made amazing friends."
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-5.jpg" alt="Parent" class="w-10 h-10 rounded-full">
+                        <div>
+                            <div class="font-bold text-sm">Sarah Mitchell</div>
+                            <div class="text-xs opacity-75">Parent</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="shop" class="py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <div class="inline-block bg-primary/10 text-primary px-6 py-2 rounded-full mb-6 font-semibold text-sm">
+                <i class="fa-solid fa-shopping-bag mr-2"></i>
+                Official Merchandise
+            </div>
+            <h2 class="text-5xl font-display font-black text-secondary mb-6">
+                Kick Off <span class="text-primary">Shop</span>
+            </h2>
+            <p class="text-gray-700 text-xl max-w-3xl mx-auto leading-relaxed">
+                Represent your academy with pride! Browse our range of official training gear and merchandise.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div id="product-1" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-80 overflow-hidden bg-gray-100">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/3614f0d88d-36adae8ba5515a05046f.png" alt="Red and black football training jersey with Kick Off England logo, modern sportswear design" />
+                    <div class="absolute top-4 right-4 bg-primary text-white px-4 py-2 rounded-full font-bold text-sm">
+                        BESTSELLER
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-semibold text-gray-500 uppercase">Training Kit</span>
+                        <div class="flex items-center space-x-1 text-yellow-400">
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Official Training Jersey</h3>
+                    <p class="text-gray-600 text-sm mb-4">Premium breathable fabric with academy crest. Available in youth and adult sizes.</p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-3xl font-black text-primary">£29.99</div>
+                        <button class="bg-secondary hover:bg-gray-800 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 flex items-center space-x-2">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="product-2" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-80 overflow-hidden bg-gray-100">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/14a97ea89a-ebe2980456172a4e9360.png" alt="Black football training shorts with red trim and Kick Off logo, athletic sportswear" />
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-semibold text-gray-500 uppercase">Training Kit</span>
+                        <div class="flex items-center space-x-1 text-yellow-400">
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-regular fa-star text-sm"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Training Shorts</h3>
+                    <p class="text-gray-600 text-sm mb-4">Lightweight performance shorts with moisture-wicking technology. Multiple sizes available.</p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-3xl font-black text-primary">£19.99</div>
+                        <button class="bg-secondary hover:bg-gray-800 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 flex items-center space-x-2">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="product-3" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-80 overflow-hidden bg-gray-100">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/abf3a2d8bc-88571e7638bdfd36d4d4.png" alt="Red and white football training jacket with Kick Off England branding, athletic outerwear" />
+                    <div class="absolute top-4 right-4 bg-green-500 text-white px-4 py-2 rounded-full font-bold text-sm">
+                        NEW
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-semibold text-gray-500 uppercase">Outerwear</span>
+                        <div class="flex items-center space-x-1 text-yellow-400">
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Academy Track Jacket</h3>
+                    <p class="text-gray-600 text-sm mb-4">Premium zip-up jacket with fleece lining. Perfect for training and casual wear.</p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-3xl font-black text-primary">£44.99</div>
+                        <button class="bg-secondary hover:bg-gray-800 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 flex items-center space-x-2">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="product-4" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-80 overflow-hidden bg-gray-100">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/cf19790bd6-870ceb1453a5914862ce.png" alt="Professional football training ball size 5, red and black design with Kick Off logo" />
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-semibold text-gray-500 uppercase">Equipment</span>
+                        <div class="flex items-center space-x-1 text-yellow-400">
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star-half-stroke text-sm"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Official Training Ball</h3>
+                    <p class="text-gray-600 text-sm mb-4">Professional quality match ball. FIFA-approved construction. Sizes 3, 4, and 5 available.</p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-3xl font-black text-primary">£24.99</div>
+                        <button class="bg-secondary hover:bg-gray-800 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 flex items-center space-x-2">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="product-5" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-80 overflow-hidden bg-gray-100">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/0f7ef5442b-02406c922c1e2277fb86.png" alt="Black sports backpack with red accents and Kick Off England logo, football equipment bag" />
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-semibold text-gray-500 uppercase">Accessories</span>
+                        <div class="flex items-center space-x-1 text-yellow-400">
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-regular fa-star text-sm"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Academy Backpack</h3>
+                    <p class="text-gray-600 text-sm mb-4">Spacious backpack with multiple compartments. Water-resistant material with padded straps.</p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-3xl font-black text-primary">£34.99</div>
+                        <button class="bg-secondary hover:bg-gray-800 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 flex items-center space-x-2">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="product-6" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-80 overflow-hidden bg-gray-100">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/6954489bf0-396b2c5a6dd215dbccd8.png" alt="Red water bottle with Kick Off England logo, sports hydration bottle with black cap" />
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-semibold text-gray-500 uppercase">Accessories</span>
+                        <div class="flex items-center space-x-1 text-yellow-400">
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                            <i class="fa-solid fa-star text-sm"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-secondary mb-2">Sports Water Bottle</h3>
+                    <p class="text-gray-600 text-sm mb-4">750ml capacity with secure flip-top lid. BPA-free and dishwasher safe. Academy branding.</p>
+                    <div class="flex items-center justify-between">
+                        <div class="text-3xl font-black text-primary">£9.99</div>
+                        <button class="bg-secondary hover:bg-gray-800 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 flex items-center space-x-2">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-12">
+            <a href="#shop" class="inline-flex items-center space-x-2 bg-primary hover:bg-red-700 text-white px-10 py-4 rounded-full font-bold text-lg transition-all duration-300 transform hover:scale-105">
+                <span>View All Products</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="blog" class="py-24 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <div class="inline-block bg-primary/10 text-primary px-6 py-2 rounded-full mb-6 font-semibold text-sm">
+                <i class="fa-solid fa-newspaper mr-2"></i>
+                Latest News & Tips
+            </div>
+            <h2 class="text-5xl font-display font-black text-secondary mb-6">
+                From The <span class="text-primary">Pitch</span>
+            </h2>
+            <p class="text-gray-700 text-xl max-w-3xl mx-auto leading-relaxed">
+                Stay updated with match reports, coaching insights, and football news from Kick Off England.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <article id="blog-1" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/b3344f9804-058877e4a2632b8ebc07.png" alt="Young football players in match action, youth football tournament game, competitive youth football" />
+                    <div class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full font-bold text-sm">
+                        Match Report
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center space-x-4 text-sm text-gray-500 mb-4">
+                        <span><i class="fa-regular fa-calendar mr-2"></i>Dec 15, 2024</span>
+                        <span><i class="fa-regular fa-user mr-2"></i>James Henderson</span>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-3 hover:text-primary transition-colors duration-300">
+                        U12s Claim Victory in Regional Finals
+                    </h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        Our Under-12s team delivered an outstanding performance to win the Regional Cup Finals 3-1. Read about the match highlights and standout performances from our young stars.
+                    </p>
+                    <a href="#" class="inline-flex items-center space-x-2 text-primary hover:text-red-700 font-semibold transition-all duration-300">
+                        <span>Read Full Report</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article id="blog-2" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/1ac0a24f36-3cc0b2f8ce399b25930e.png" alt="Football coach demonstrating dribbling technique to young player, coaching tips and techniques" />
+                    <div class="absolute top-4 left-4 bg-secondary text-white px-4 py-2 rounded-full font-bold text-sm">
+                        Coaching Tips
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center space-x-4 text-sm text-gray-500 mb-4">
+                        <span><i class="fa-regular fa-calendar mr-2"></i>Dec 12, 2024</span>
+                        <span><i class="fa-regular fa-user mr-2"></i>Sarah Thompson</span>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-3 hover:text-primary transition-colors duration-300">
+                        5 Essential Dribbling Drills for Youth Players
+                    </h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        Improve your child's ball control with these proven dribbling exercises. Perfect for practicing at home or in small groups. Suitable for ages 6-12.
+                    </p>
+                    <a href="#" class="inline-flex items-center space-x-2 text-primary hover:text-red-700 font-semibold transition-all duration-300">
+                        <span>Read More</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article id="blog-3" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/5d621211df-55757f3e28aca86e8d87.png" alt="Young football player celebrating goal with teammates, youth football success story" />
+                    <div class="absolute top-4 left-4 bg-green-500 text-white px-4 py-2 rounded-full font-bold text-sm">
+                        Success Story
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center space-x-4 text-sm text-gray-500 mb-4">
+                        <span><i class="fa-regular fa-calendar mr-2"></i>Dec 10, 2024</span>
+                        <span><i class="fa-regular fa-user mr-2"></i>Admin</span>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-3 hover:text-primary transition-colors duration-300">
+                        Former Student Signs with Premier League Academy
+                    </h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        Congratulations to Tom Williams, who started with us at age 7 and has now signed with a Premier League club's academy. His journey shows what dedication can achieve.
+                    </p>
+                    <a href="#" class="inline-flex items-center space-x-2 text-primary hover:text-red-700 font-semibold transition-all duration-300">
+                        <span>Read His Story</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article id="blog-4" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/8eafc4366b-627235dd84b2c320869c.png" alt="Young athletes doing fitness training exercises, youth football conditioning and fitness" />
+                    <div class="absolute top-4 left-4 bg-secondary text-white px-4 py-2 rounded-full font-bold text-sm">
+                        Training Guide
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center space-x-4 text-sm text-gray-500 mb-4">
+                        <span><i class="fa-regular fa-calendar mr-2"></i>Dec 8, 2024</span>
+                        <span><i class="fa-regular fa-user mr-2"></i>Mike Roberts</span>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-3 hover:text-primary transition-colors duration-300">
+                        Nutrition Tips for Young Athletes
+                    </h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        What should young footballers eat before and after training? Our sports nutritionist shares expert advice on fueling performance and recovery.
+                    </p>
+                    <a href="#" class="inline-flex items-center space-x-2 text-primary hover:text-red-700 font-semibold transition-all duration-300">
+                        <span>Learn More</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article id="blog-5" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/360debe689-cb7c44564035e7f70bd5.png" alt="Football team celebrating championship trophy win, youth football tournament victory" />
+                    <div class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full font-bold text-sm">
+                        News
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center space-x-4 text-sm text-gray-500 mb-4">
+                        <span><i class="fa-regular fa-calendar mr-2"></i>Dec 5, 2024</span>
+                        <span><i class="fa-regular fa-user mr-2"></i>Admin</span>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-3 hover:text-primary transition-colors duration-300">
+                        New Elite Program Launches January 2025
+                    </h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        We're excited to announce our new Elite Development Program for talented players aged 13-17. Limited spaces available. Trials begin in January.
+                    </p>
+                    <a href="#" class="inline-flex items-center space-x-2 text-primary hover:text-red-700 font-semibold transition-all duration-300">
+                        <span>Get Details</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article id="blog-6" class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                <div class="relative h-64 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/d6a1ec539f-7fd2c6554bf4eccc7ed6.png" alt="Young goalkeeper making save during training, goalkeeper coaching and technique" />
+                    <div class="absolute top-4 left-4 bg-secondary text-white px-4 py-2 rounded-full font-bold text-sm">
+                        Coaching Tips
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center space-x-4 text-sm text-gray-500 mb-4">
+                        <span><i class="fa-regular fa-calendar mr-2"></i>Dec 3, 2024</span>
+                        <span><i class="fa-regular fa-user mr-2"></i>David Clarke</span>
+                    </div>
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-3 hover:text-primary transition-colors duration-300">
+                        Goalkeeper Training: Building Confidence
+                    </h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        Our goalkeeper coach shares insights on developing young keepers' technical skills and mental resilience. Essential reading for aspiring shot-stoppers.
+                    </p>
+                    <a href="#" class="inline-flex items-center space-x-2 text-primary hover:text-red-700 font-semibold transition-all duration-300">
+                        <span>Read Article</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+        </div>
+
+        <div class="text-center mt-12">
+            <a href="#blog" class="inline-flex items-center space-x-2 bg-secondary hover:bg-gray-800 text-white px-10 py-4 rounded-full font-bold text-lg transition-all duration-300 transform hover:scale-105">
+                <span>View All Articles</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <div class="inline-block bg-primary/10 text-primary px-6 py-2 rounded-full mb-6 font-semibold text-sm">
+                <i class="fa-solid fa-envelope mr-2"></i>
+                Get In Touch
+            </div>
+            <h2 class="text-5xl font-display font-black text-secondary mb-6">
+                Contact <span class="text-primary">Kick Off</span>
+            </h2>
+            <p class="text-gray-700 text-xl max-w-3xl mx-auto leading-relaxed">
+                Have questions? Want to book a free taster session? We'd love to hear from you!
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div id="contact-info">
+                <div class="bg-white rounded-2xl shadow-xl p-10 mb-8">
+                    <h3 class="text-3xl font-display font-bold text-secondary mb-8">Contact Information</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-location-dot text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-secondary mb-2">Our Location</h4>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Kick Off Training Ground<br/>
+                                    123 Stadium Road<br/>
+                                    Manchester, M16 0RA<br/>
+                                    United Kingdom
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-phone text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-secondary mb-2">Phone Numbers</h4>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Main: +44 161 123 4567<br/>
+                                    WhatsApp: +44 7700 900123<br/>
+                                    24/7 Support: +44 800 123 456
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-envelope text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-secondary mb-2">Email Addresses</h4>
+                                <p class="text-gray-700 leading-relaxed">
+                                    General: info@kickoffengland.com<br/>
+                                    Bookings: bookings@kickoffengland.com<br/>
+                                    Coaching: coaching@kickoffengland.com
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-clock text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-secondary mb-2">Opening Hours</h4>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Monday - Friday: 9:00 AM - 8:00 PM<br/>
+                                    Saturday: 8:00 AM - 6:00 PM<br/>
+                                    Sunday: 9:00 AM - 5:00 PM
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-8 border-t border-gray-200">
+                        <a href="#book" class="block w-full bg-primary hover:bg-red-700 text-white text-center px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 transform hover:scale-105">
+                            <i class="fa-solid fa-calendar-check mr-2"></i>
+                            Book Free Taster Session
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl p-8">
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-6">Follow Us</h3>
+                    <div class="grid grid-cols-3 gap-4">
+                        <a href="#" class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-xl hover:bg-primary hover:text-white transition-all duration-300 transform hover:scale-105">
+                            <i class="fa-brands fa-facebook-f text-3xl mb-3"></i>
+                            <span class="text-sm font-semibold">Facebook</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-xl hover:bg-primary hover:text-white transition-all duration-300 transform hover:scale-105">
+                            <i class="fa-brands fa-instagram text-3xl mb-3"></i>
+                            <span class="text-sm font-semibold">Instagram</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-xl hover:bg-primary hover:text-white transition-all duration-300 transform hover:scale-105">
+                            <i class="fa-brands fa-twitter text-3xl mb-3"></i>
+                            <span class="text-sm font-semibold">Twitter</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-xl hover:bg-primary hover:text-white transition-all duration-300 transform hover:scale-105">
+                            <i class="fa-brands fa-youtube text-3xl mb-3"></i>
+                            <span class="text-sm font-semibold">YouTube</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-xl hover:bg-primary hover:text-white transition-all duration-300 transform hover:scale-105">
+                            <i class="fa-brands fa-tiktok text-3xl mb-3"></i>
+                            <span class="text-sm font-semibold">TikTok</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center justify-center p-6 bg-gray-50 rounded-xl hover:bg-primary hover:text-white transition-all duration-300 transform hover:scale-105">
+                            <i class="fa-brands fa-linkedin-in text-3xl mb-3"></i>
+                            <span class="text-sm font-semibold">LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="contact-form">
+                <div class="bg-white rounded-2xl shadow-xl p-10">
+                    <h3 class="text-3xl font-display font-bold text-secondary mb-8">Send Us a Message</h3>
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">First Name *</label>
+                                <input type="text" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-all duration-300" placeholder="John" required>
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Last Name *</label>
+                                <input type="text" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-all duration-300" placeholder="Smith" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Email Address *</label>
+                            <input type="email" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-all duration-300" placeholder="john.smith@example.com" required>
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Phone Number *</label>
+                            <input type="tel" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-all duration-300" placeholder="+44 7700 900123" required>
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Child's Age (if applicable)</label>
+                            <select class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-all duration-300">
+                                <option>Select age range</option>
+                                <option>2-5 years (Little Kicks)</option>
+                                <option>6-12 years (Youth Academy)</option>
+                                <option>13-17 years (Elite Program)</option>
+                                <option>18-23 years (Pro Development)</option>
+                                <option>Other/General Inquiry</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Subject *</label>
+                            <input type="text" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-all duration-300" placeholder="Booking inquiry" required>
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Message *</label>
+                            <textarea rows="5" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none transition-all duration-300" placeholder="Tell us about your inquiry..." required></textarea>
+                        </div>
+
+                        <div class="flex items-start space-x-3">
+                            <input type="checkbox" id="privacy" class="mt-1 w-5 h-5 text-primary border-2 border-gray-300 rounded focus:ring-primary" required>
+                            <label for="privacy" class="text-sm text-gray-600">
+                                I agree to the <a href="#terms" class="text-primary hover:underline font-semibold">Terms & Conditions</a> and <a href="#privacy" class="text-primary hover:underline font-semibold">Privacy Policy</a> *
+                            </label>
+                        </div>
+
+                        <button type="submit" class="w-full bg-primary hover:bg-red-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 transform hover:scale-105 flex items-center justify-center space-x-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Send Message</span>
+                        </button>
+
+                        <p class="text-center text-sm text-gray-500 mt-4">
+                            We typically respond within 24 hours
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="footer" class="bg-secondary text-white pt-20 pb-8">
+    <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div id="footer-about">
+                <div class="mb-6">
+                    <img class="h-20 w-auto" src="https://leanlivingjourney.com/wp-content/uploads/2025/11/Untitled-design-1.png" alt="Kick Off England Logo" />
+                    <h2>COACHING</h2>
+                </div>
+                <p class="text-gray-400 leading-relaxed mb-6">
+                    Building future football stars through expert coaching, state-of-the-art facilities, and a proven development pathway for players aged 2-23.
+                </p>
+                <a href="#book" class="inline-flex items-center space-x-2 bg-primary hover:bg-red-700 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Book Free Taster</span>
+                </a>
+            </div>
+
+            <div id="footer-links">
+                <h3 class="text-xl font-display font-bold mb-6">Quick Links</h3>
+                <ul class="space-y-3">
+                    <li><a href="#home" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-xs"></i><span>Home</span></a></li>
+                    <li><a href="#about" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-xs"></i><span>About Us</span></a></li>
+                    <li><a href="#success" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-xs"></i><span>Success Stories</span></a></li>
+                    <li><a href="#shop" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-xs"></i><span>Shop</span></a></li>
+                    <li><a href="#blog" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-xs"></i><span>Blog & News</span></a></li>
+                    <li><a href="#calendar" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-xs"></i><span>Training Calendar</span></a></li>
+                    <li><a href="#venue" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-xs"></i><span>Our Venue</span></a></li>
+                    <li><a href="#terms" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-xs"></i><span>Terms & Conditions</span></a></li>
+                </ul>
+            </div>
+
+            <div id="footer-services">
+                <h3 class="text-xl font-display font-bold mb-6">Our Services</h3>
+                <ul class="space-y-3">
+                    <li><a href="#services" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-futbol text-xs"></i><span>Little Kicks (Ages 2-5)</span></a></li>
+                    <li><a href="#services" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-futbol text-xs"></i><span>Youth Academy (Ages 6-12)</span></a></li>
+                    <li><a href="#services" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-futbol text-xs"></i><span>Elite Program (Ages 13-17)</span></a></li>
+                    <li><a href="#services" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-futbol text-xs"></i><span>Pro Development (Ages 18-23)</span></a></li>
+                    <li><a href="#services" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-futbol text-xs"></i><span>Special Events</span></a></li>
+                    <li><a href="#services" class="text-gray-400 hover:text-primary transition-colors duration-300 flex items-center space-x-2"><i class="fa-solid fa-futbol text-xs"></i><span>Birthday Parties</span></a></li>
+                </ul>
+            </div>
+
+            <div id="footer-contact">
+                <h3 class="text-xl font-display font-bold mb-6">Contact Info</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start space-x-3">
+                        <i class="fa-solid fa-location-dot text-primary mt-1"></i>
+                        <span class="text-gray-400">123 Stadium Road<br/>Manchester, M16 0RA<br/>United Kingdom</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-phone text-primary"></i>
+                        <a href="tel:+441611234567" class="text-gray-400 hover:text-primary transition-colors duration-300">+44 161 123 4567</a>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-brands fa-whatsapp text-primary"></i>
+                        <a href="https://wa.me/447700900123" class="text-gray-400 hover:text-primary transition-colors duration-300">+44 7700 900123</a>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-envelope text-primary"></i>
+                        <a href="mailto:info@kickoffengland.com" class="text-gray-400 hover:text-primary transition-colors duration-300">info@kickoffengland.com</a>
+                    </li>
+                </ul>
+                
+                <div class="mt-6">
+                    <h4 class="text-sm font-bold mb-3 text-gray-300">We Accept</h4>
+                    <div class="flex items-center space-x-3">
+                        <i class="fa-brands fa-cc-visa text-3xl text-gray-400"></i>
+                        <i class="fa-brands fa-cc-mastercard text-3xl text-gray-400"></i>
+                        <i class="fa-brands fa-cc-amex text-3xl text-gray-400"></i>
+                        <i class="fa-brands fa-cc-paypal text-3xl text-gray-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-700 pt-8">
+            <div class="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
+                <p class="text-gray-400 text-sm">
+                    © 2025 Kick Off England Football Coaching. All rights reserved.
+                </p>
+                <div class="flex items-center space-x-6">
+                    <a href="#" class="w-10 h-10 bg-gray-700 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                        <i class="fa-brands fa-facebook-f text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-gray-700 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                        <i class="fa-brands fa-instagram text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-gray-700 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                        <i class="fa-brands fa-twitter text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-gray-700 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                        <i class="fa-brands fa-youtube text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-gray-700 hover:bg-primary rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                        <i class="fa-brands fa-tiktok text-white"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
